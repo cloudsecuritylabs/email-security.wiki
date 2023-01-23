@@ -13,4 +13,5 @@
 
 # open port 25!
 
-# v=spf1 a mx ip4:94.144.242.215 -all
+## v=spf1 a mx ip4:94.144.242.215 -all
+## PTR - reverse DNS should also be added
