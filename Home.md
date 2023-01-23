@@ -12,3 +12,5 @@
 - https://www.hmailserver.com/
 
 # open port 25!
+
+# v=spf1 a mx ipv4:94.144.242.215 -all
