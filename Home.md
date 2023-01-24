@@ -26,3 +26,7 @@
 
 # Email Message analyzer
 https://mha.azurewebsites.net/
+
+# Test Email
+test.pythonapp007@gmail.com
+test.pythonapp007@yahoo.com
